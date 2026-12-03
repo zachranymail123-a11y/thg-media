@@ -1,12 +1,12 @@
 {
- "at": "2026-12-03T23:04+01:00",
+ "at": "2026-12-03T23:10+01:00",
  "souhrn": {
   "stav": "ok",
   "nadpis": "Plán na zítřek připraven",
-  "veta": "Hlavní mozek připravil 17 publikací. Nejvíc sází na Grand Theft Auto V, Minecraft, Grand Theft Auto VI.",
+  "veta": "Hlavní mozek připravil 17 příspěvků na sítě. Nejvíc sází na Grand Theft Auto V, Minecraft, Grand Theft Auto VI.",
   "cisla": [
    {
-    "n": "17",
+    "n": 17,
     "popis": "naplánováno"
    },
    {
@@ -15,11 +15,11 @@
    },
    {
     "n": 10,
-    "popis": "slevových publikací čeká na ověření"
+    "popis": "slevových příspěvků čeká na ověření"
    },
    {
     "n": 1,
-    "popis": "omezené účty"
+    "popis": "účet s omezením"
    }
   ],
   "dalsi": [
@@ -51,19 +51,11 @@
   },
   {
    "den": "3. 12.",
-   "kde": "Hlavní mozek",
-   "kdo": "automaticky",
-   "nadpis": "Výběr her pro zítřek: Grand Theft Auto V, Minecraft, Grand Theft Auto VI",
-   "proc": "Málo dat, pořadí podle signálů: GTA V a Minecraft mají nejvíc prokliků za 7 dní (po 4, 10–13 návštěv – slabý signál) a trendují; GTA VI se hledá na Googlu (gta 6, 58 zobrazení) a trenduje; RDR2, Metro, Nine Sols mají prokliky; Zaklínač 3 táhne na YouTube; Gotham Knights a Division 2 zájem na sítích.",
-   "vysledek": "zatím měříme"
-  },
-  {
-   "den": "3. 12.",
    "kde": "YouTube",
    "kdo": "automaticky",
    "nadpis": "Postup na YouTube zůstává",
-   "proc": "zhlédnutí 2 796 → 3 266, minuty sledování 7 486 → 11 931 (týden do 30. 11.)",
-   "vysledek": "zatím měříme"
+   "proc": "za týden do 30. 11. vzrostla zhlédnutí 2 796 → 3 266 (+17 %) a minuty sledování 7 486 → 11 931 (+59 %) proti týdnu předtím",
+   "vysledek": "ověří se při dalším týdenním vyhodnocení"
   },
   {
    "den": "3. 12.",
@@ -71,7 +63,7 @@
    "kdo": "Claude (audit s ChatGPT)",
    "nadpis": "Slevy už nevyjdou bez ranní kontroly",
    "pred": "slevový příspěvek vyšel tak, jak ho mozek večer naplánoval",
-   "ted": "čeká jako koncept, ráno se procenta i odkaz ověří proti webu a vyjde jen přesně ověřený text",
+   "ted": "čeká připravený, ale zatím nepovolený; ráno se procenta i odkaz ověří proti webu a vyjde jen přesně ověřený text",
    "proc": "aby žádná reklama neslibovala slevu, která už na webu neplatí",
    "vysledek": "zatím měříme"
   }
@@ -86,27 +78,27 @@
    "radky": [
     {
      "popis": "Naše weby · 7 dní",
-     "hodnota": "1 183 návštěv · 34 z nich kliklo do obchodu",
-     "pozn": "lidé, ne roboti"
+     "hodnota": "1 183 návštěv · 34 z nich pokračovalo do obchodu",
+     "pozn": "jen lidé, roboti se nepočítají"
     },
     {
-     "popis": "YouTube TheHardwareGuru · 7 dní",
+     "popis": "YouTube TheHardwareGuru · týden 25. 11.–1. 12.",
      "hodnota": "3 393 zhlédnutí (+31 % proti týdnu předtím)",
      "pozn": null
     },
     {
      "popis": "Sociální sítě · 30 dní",
      "hodnota": "182 412 zhlédnutí",
-     "pozn": "měřeno 22. 11."
+     "pozn": "⚠ údaj je 11 dní starý (měřeno 22. 11.)"
     },
     {
-     "popis": "Trendy her venku",
-     "hodnota": "30 her, o které je teď zájem (Twitch, Steam, IGDB)",
+     "popis": "Hry populární na internetu",
+     "hodnota": "sledujeme 30 her (Twitch, Steam, IGDB)",
      "pozn": null
     },
     {
      "popis": "Co lidé hledají na Googlu a YouTube",
-     "hodnota": "12 hledaných frází",
+     "hodnota": "sledujeme 12 hledaných výrazů",
      "pozn": null
     }
    ],
@@ -127,33 +119,33 @@
      "radky": [
       {
        "popis": "NejlevnějšíHry",
-       "hodnota": "z 411 návštěv kliklo 9 (2,2 %)",
+       "hodnota": "z 411 návštěv pokračovalo do obchodu 9 (2,2 %)",
        "pozn": null
       },
       {
        "popis": "GameKeysDeals",
-       "hodnota": "z 400 návštěv kliklo 21 (5,2 %)",
+       "hodnota": "z 400 návštěv pokračovalo do obchodu 21 (5,2 %)",
        "pozn": null
       },
       {
        "popis": "Division2Builds",
-       "hodnota": "z 177 návštěv kliklo 0 (0 %)",
+       "hodnota": "z 177 návštěv pokračovalo do obchodu 0 (0 %)",
        "pozn": null
       },
       {
        "popis": "SoftKeysDeals",
-       "hodnota": "z 135 návštěv kliklo 3 (2,2 %)",
+       "hodnota": "z 135 návštěv pokračovalo do obchodu 3 (2,2 %)",
        "pozn": null
       },
       {
        "popis": "TheHardwareGuru",
-       "hodnota": "z 60 návštěv kliklo 1 (1,7 %)",
+       "hodnota": "z 60 návštěv pokračovalo do obchodu 1 (1,7 %)",
        "pozn": null
       },
       {
        "popis": "Nejlépe táhne",
-       "hodnota": "Grand Theft Auto V (4 z 13 návštěv kliklo), Minecraft (3 z 10 návštěv kliklo)",
-       "pozn": "malý vzorek – jen orientačně"
+       "hodnota": "Grand Theft Auto V (z 13 návštěv pokračovali do obchodu 4), Minecraft (z 10 návštěv pokračovali do obchodu 3)",
+       "pozn": "zatím málo návštěvníků na jistý závěr"
       }
      ],
      "doporuceni": "Víc propagovat: Grand Theft Auto V, Minecraft, Grand Theft Auto VI, Elden Ring"
@@ -163,27 +155,27 @@
      "veta": "Hlídá, co na kanálech funguje a co ne.",
      "radky": [
       {
-       "popis": "Zhlédnutí za týden",
+       "popis": "Zhlédnutí · týden 25. 11.–1. 12.",
        "hodnota": "+31 %",
        "pozn": "proti týdnu předtím"
       },
       {
-       "popis": "Doba sledování za týden",
+       "popis": "Doba sledování · týden 25. 11.–1. 12.",
        "hodnota": "+76 %",
        "pozn": "proti týdnu předtím"
       },
       {
        "popis": "Zjištění",
-       "hodnota": "Shorty dlouhé 16–30 s mají o 36 % lepší výsledky než ostatní (130 videí).",
+       "hodnota": "Shorty dlouhé 16–30 s si vedou o 36 % lépe než ostatní (130 videí).",
        "pozn": null
       },
       {
        "popis": "Zjištění",
-       "hodnota": "Shorty dlouhé nad 60 s mají o 39 % horší výsledky než ostatní (22 videí).",
+       "hodnota": "Shorty dlouhé nad 60 s si vedou o 39 % hůř než ostatní (22 videí).",
        "pozn": null
       }
      ],
-     "doporuceni": "Kanál roste – nic neměnit, držet současný postup."
+     "doporuceni": "Kanál roste – současný způsob tvorby zatím ponecháváme."
     },
     {
      "nazev": "Manažer sociálních sítí",
@@ -212,24 +204,39 @@
    "posledni": "před 1 h",
    "radky": [
     {
-     "popis": "Vybrané hry",
-     "hodnota": "Grand Theft Auto V, Minecraft, Grand Theft Auto VI, Red Dead Redemption 2, The Witcher 3: Wild Hunt, Metro: Last Light Redux",
+     "popis": "Grand Theft Auto V, Minecraft",
+     "hodnota": "návštěvníci těchto her často pokračují do obchodu – víc je propagujeme",
      "pozn": null
     },
     {
-     "popis": "Proč",
-     "hodnota": "Málo dat, pořadí podle signálů: GTA V a Minecraft mají nejvíc prokliků za 7 dní (po 4, 10–13 návštěv – slabý signál) a trendují; GTA VI se hledá na Googlu (gta 6, 58 zobrazení) a trenduje; RDR2, Metro, Nine Sols mají prokliky; Zaklínač 3 táhne na YouTube; Gotham Knights a Division 2 zájem na sítích.",
+     "popis": "Grand Theft Auto VI, The Witcher 3: Wild Hunt, Elden Ring",
+     "hodnota": "o hru je zájem na internetu – zkoušíme, jestli přivede lidi i k nám",
+     "pozn": null
+    },
+    {
+     "popis": "Dále",
+     "hodnota": "Red Dead Redemption 2, Metro: Last Light Redux, Nine Sols, Gotham Knights",
+     "pozn": "zájem na webu, YouTube nebo sítích"
+    },
+    {
+     "popis": "Pozor",
+     "hodnota": "zatím máme málo údajů, výběr dál ověřujeme",
      "pozn": null
     },
     {
      "popis": "Co udělal",
-     "hodnota": "naplánoval 17 z 17 publikací, 2 záměrně vynechal",
+     "hodnota": "z 19 zamýšlených příspěvků na sítích jich 17 naplánoval a 2 záměrně vynechal",
      "pozn": null
     },
     {
      "popis": "Proč vynechal",
-     "hodnota": "TikTok HHN po obnovení účtu nejvýš 1 příspěvek denně – zvolena zpráva (bez slevy)",
+     "hodnota": "TikTok Horké Herní Novinky po obnovení účtu nejvýš 1 příspěvek denně – zvolena zpráva (bez slevy)",
      "pozn": null
+    },
+    {
+     "popis": "Celé zdůvodnění mozku",
+     "hodnota": "Málo dat, pořadí podle signálů: GTA V a Minecraft mají nejvíc prokliků za 7 dní (po 4, 10–13 návštěv – slabý signál) a trendují; GTA VI se hledá na Googlu (gta 6, 58 zobrazení) a trenduje; RDR2, Metro, Nine Sols mají prokliky; Zaklínač 3 táhne na YouTube; Gotham Knights a Division 2 zájem na sítích.",
+     "pozn": "jeho vlastní záznam"
     }
    ],
    "rozhodnuti": null
@@ -244,7 +251,7 @@
    "rozhodnuti": null,
    "plan": [
     {
-     "cas": "kdykoli",
+     "cas": "bez času",
      "znacka": "TheHardwareGuru",
      "co": "2 hry zdarma",
      "druh": "hra zdarma",
@@ -315,7 +322,7 @@
     },
     {
      "popis": "Dnes vyšlo",
-     "hodnota": "16 publikací",
+     "hodnota": "16 z 16 plánovaných příspěvků na sítích",
      "pozn": null
     }
    ],
@@ -340,11 +347,11 @@
     },
     {
      "popis": "Všechny weby · 7 dní",
-     "hodnota": "1 183 návštěv · 34 prokliků",
+     "hodnota": "1 183 návštěv · 34 z nich pokračovalo do obchodu",
      "pozn": null
     }
    ],
-   "rozhodnuti": "Tyhle výsledky se vracejí manažerům a ovlivní další plán."
+   "rozhodnuti": "YouTube přivádí lidi i prokliky do obchodů; sítě zatím lidi přivádějí, ale do obchodu z nich zatím nikdo nepokračoval. Tyhle výsledky se vracejí manažerům a ovlivní další plán."
   }
  ],
  "testy": [
