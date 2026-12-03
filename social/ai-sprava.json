@@ -1,0 +1,364 @@
+{
+ "at": "2026-12-03T23:04+01:00",
+ "souhrn": {
+  "stav": "ok",
+  "nadpis": "Plán na zítřek připraven",
+  "veta": "Hlavní mozek připravil 17 publikací. Nejvíc sází na Grand Theft Auto V, Minecraft, Grand Theft Auto VI.",
+  "cisla": [
+   {
+    "n": "17",
+    "popis": "naplánováno"
+   },
+   {
+    "n": 2,
+    "popis": "záměrně vynecháno"
+   },
+   {
+    "n": 10,
+    "popis": "slevových publikací čeká na ověření"
+   },
+   {
+    "n": 1,
+    "popis": "omezené účty"
+   }
+  ],
+  "dalsi": [
+   {
+    "cas": "06:30",
+    "co": "kontrola pravdivosti slev"
+   },
+   {
+    "cas": "07:20",
+    "co": "uvolnění ověřených slev"
+   },
+   {
+    "cas": "09:05",
+    "co": "první příspěvek"
+   }
+  ]
+ },
+ "zasah": null,
+ "zmeny": [
+  {
+   "den": "3. 12.",
+   "kde": "Sociální sítě",
+   "kdo": "automaticky",
+   "nadpis": "Horké Herní Novinky TikTok: vrací se do provozu",
+   "pred": "pozastaveno",
+   "ted": "nejvýš 1 příspěvek denně",
+   "proc": "účet byl obnoven, proto zatím vydáváme opatrně",
+   "vysledek": "zatím měříme"
+  },
+  {
+   "den": "3. 12.",
+   "kde": "Hlavní mozek",
+   "kdo": "automaticky",
+   "nadpis": "Výběr her pro zítřek: Grand Theft Auto V, Minecraft, Grand Theft Auto VI",
+   "proc": "Málo dat, pořadí podle signálů: GTA V a Minecraft mají nejvíc prokliků za 7 dní (po 4, 10–13 návštěv – slabý signál) a trendují; GTA VI se hledá na Googlu (gta 6, 58 zobrazení) a trenduje; RDR2, Metro, Nine Sols mají prokliky; Zaklínač 3 táhne na YouTube; Gotham Knights a Division 2 zájem na sítích.",
+   "vysledek": "zatím měříme"
+  },
+  {
+   "den": "3. 12.",
+   "kde": "YouTube",
+   "kdo": "automaticky",
+   "nadpis": "Postup na YouTube zůstává",
+   "proc": "zhlédnutí 2 796 → 3 266, minuty sledování 7 486 → 11 931 (týden do 30. 11.)",
+   "vysledek": "zatím měříme"
+  },
+  {
+   "den": "3. 12.",
+   "kde": "Bezpečnost reklam",
+   "kdo": "Claude (audit s ChatGPT)",
+   "nadpis": "Slevy už nevyjdou bez ranní kontroly",
+   "pred": "slevový příspěvek vyšel tak, jak ho mozek večer naplánoval",
+   "ted": "čeká jako koncept, ráno se procenta i odkaz ověří proti webu a vyjde jen přesně ověřený text",
+   "proc": "aby žádná reklama neslibovala slevu, která už na webu neplatí",
+   "vysledek": "zatím měříme"
+  }
+ ],
+ "kroky": [
+  {
+   "nazev": "Co jsme zjistili",
+   "veta": "Odkud bereme informace, podle kterých se rozhoduje.",
+   "stav": "ok",
+   "stav_text": "V pořádku",
+   "posledni": "před 6 h",
+   "radky": [
+    {
+     "popis": "Naše weby · 7 dní",
+     "hodnota": "1 183 návštěv · 34 z nich kliklo do obchodu",
+     "pozn": "lidé, ne roboti"
+    },
+    {
+     "popis": "YouTube TheHardwareGuru · 7 dní",
+     "hodnota": "3 393 zhlédnutí (+31 % proti týdnu předtím)",
+     "pozn": null
+    },
+    {
+     "popis": "Sociální sítě · 30 dní",
+     "hodnota": "182 412 zhlédnutí",
+     "pozn": "měřeno 22. 11."
+    },
+    {
+     "popis": "Trendy her venku",
+     "hodnota": "30 her, o které je teď zájem (Twitch, Steam, IGDB)",
+     "pozn": null
+    },
+    {
+     "popis": "Co lidé hledají na Googlu a YouTube",
+     "hodnota": "12 hledaných frází",
+     "pozn": null
+    }
+   ],
+   "rozhodnuti": null
+  },
+  {
+   "nazev": "Co doporučují manažeři",
+   "veta": "Tři manažeři pracují vedle sebe a své závěry předávají mozku.",
+   "stav": "ok",
+   "stav_text": "V pořádku",
+   "posledni": null,
+   "radky": [],
+   "rozhodnuti": null,
+   "manazeri": [
+    {
+     "nazev": "Manažer webů",
+     "veta": "Sleduje, kudy lidé na webech chodí a kde klikají do obchodů.",
+     "radky": [
+      {
+       "popis": "NejlevnějšíHry",
+       "hodnota": "z 411 návštěv kliklo 9 (2,2 %)",
+       "pozn": null
+      },
+      {
+       "popis": "GameKeysDeals",
+       "hodnota": "z 400 návštěv kliklo 21 (5,2 %)",
+       "pozn": null
+      },
+      {
+       "popis": "Division2Builds",
+       "hodnota": "z 177 návštěv kliklo 0 (0 %)",
+       "pozn": null
+      },
+      {
+       "popis": "SoftKeysDeals",
+       "hodnota": "z 135 návštěv kliklo 3 (2,2 %)",
+       "pozn": null
+      },
+      {
+       "popis": "TheHardwareGuru",
+       "hodnota": "z 60 návštěv kliklo 1 (1,7 %)",
+       "pozn": null
+      },
+      {
+       "popis": "Nejlépe táhne",
+       "hodnota": "Grand Theft Auto V (4 z 13 návštěv kliklo), Minecraft (3 z 10 návštěv kliklo)",
+       "pozn": "malý vzorek – jen orientačně"
+      }
+     ],
+     "doporuceni": "Víc propagovat: Grand Theft Auto V, Minecraft, Grand Theft Auto VI, Elden Ring"
+    },
+    {
+     "nazev": "YouTube manažer",
+     "veta": "Hlídá, co na kanálech funguje a co ne.",
+     "radky": [
+      {
+       "popis": "Zhlédnutí za týden",
+       "hodnota": "+31 %",
+       "pozn": "proti týdnu předtím"
+      },
+      {
+       "popis": "Doba sledování za týden",
+       "hodnota": "+76 %",
+       "pozn": "proti týdnu předtím"
+      },
+      {
+       "popis": "Zjištění",
+       "hodnota": "Shorty dlouhé 16–30 s mají o 36 % lepší výsledky než ostatní (130 videí).",
+       "pozn": null
+      },
+      {
+       "popis": "Zjištění",
+       "hodnota": "Shorty dlouhé nad 60 s mají o 39 % horší výsledky než ostatní (22 videí).",
+       "pozn": null
+      }
+     ],
+     "doporuceni": "Kanál roste – nic neměnit, držet současný postup."
+    },
+    {
+     "nazev": "Manažer sociálních sítí",
+     "veta": "Hlídá účty na Facebooku, Instagramu, TikToku a Threads.",
+     "radky": [
+      {
+       "popis": "Účty bez omezení",
+       "hodnota": "11 z 12",
+       "pozn": null
+      },
+      {
+       "popis": "Horké Herní Novinky TikTok",
+       "hodnota": "vrací se do provozu – nejvýš 1 příspěvek denně",
+       "pozn": "TikTok zakázal zveřejňování 30. 11., účet obnoven 1. 12. po odvolání; pauza do 3. 12."
+      }
+     ],
+     "doporuceni": "Dokončit test nejlepších časů vydávání (do 5. 12.), omezené účty nezatěžovat."
+    }
+   ]
+  },
+  {
+   "nazev": "Jak rozhodl hlavní mozek",
+   "veta": "Každý večer spojí zjištění manažerů a tvoje pravidla a rozhodne, co vyjde zítra.",
+   "stav": "ok",
+   "stav_text": "Plán dokončen",
+   "posledni": "před 1 h",
+   "radky": [
+    {
+     "popis": "Vybrané hry",
+     "hodnota": "Grand Theft Auto V, Minecraft, Grand Theft Auto VI, Red Dead Redemption 2, The Witcher 3: Wild Hunt, Metro: Last Light Redux",
+     "pozn": null
+    },
+    {
+     "popis": "Proč",
+     "hodnota": "Málo dat, pořadí podle signálů: GTA V a Minecraft mají nejvíc prokliků za 7 dní (po 4, 10–13 návštěv – slabý signál) a trendují; GTA VI se hledá na Googlu (gta 6, 58 zobrazení) a trenduje; RDR2, Metro, Nine Sols mají prokliky; Zaklínač 3 táhne na YouTube; Gotham Knights a Division 2 zájem na sítích.",
+     "pozn": null
+    },
+    {
+     "popis": "Co udělal",
+     "hodnota": "naplánoval 17 z 17 publikací, 2 záměrně vynechal",
+     "pozn": null
+    },
+    {
+     "popis": "Proč vynechal",
+     "hodnota": "TikTok HHN po obnovení účtu nejvýš 1 příspěvek denně – zvolena zpráva (bez slevy)",
+     "pozn": null
+    }
+   ],
+   "rozhodnuti": null
+  },
+  {
+   "nazev": "Co vyjde",
+   "veta": "Plán příspěvků na sociální sítě na 4. 12.",
+   "stav": "ok",
+   "stav_text": "Plán připraven",
+   "posledni": "před 6 h",
+   "radky": [],
+   "rozhodnuti": null,
+   "plan": [
+    {
+     "cas": "kdykoli",
+     "znacka": "TheHardwareGuru",
+     "co": "2 hry zdarma",
+     "druh": "hra zdarma",
+     "site": "Pinterest",
+     "stav": "naplánováno"
+    },
+    {
+     "cas": "09:05",
+     "znacka": "Horké Herní Novinky",
+     "co": "GTA 6 může dostat rozšíření, tvrdí Jason Schreier",
+     "druh": "novinka",
+     "site": "Facebook, Instagram, TikTok",
+     "stav": "naplánováno"
+    },
+    {
+     "cas": "09:05",
+     "znacka": "Hot Gaming News Daily",
+     "co": "GTA 6 Soundtrack Reaches No. 1 on Billboard 200",
+     "druh": "novinka",
+     "site": "Facebook, Instagram, Threads",
+     "stav": "naplánováno"
+    },
+    {
+     "cas": "12:05",
+     "znacka": "Horké Herní Novinky",
+     "co": "Sleva: Grand Theft Auto VI",
+     "druh": "sleva",
+     "site": "Facebook, Instagram, TikTok",
+     "stav": "čeká na ranní ověření slevy"
+    },
+    {
+     "cas": "12:05",
+     "znacka": "Hot Gaming News Daily",
+     "co": "Sleva: Red Dead Redemption 2",
+     "druh": "sleva",
+     "site": "Facebook, Instagram, Threads",
+     "stav": "čeká na ranní ověření slevy"
+    },
+    {
+     "cas": "22:05",
+     "znacka": "Horké Herní Novinky",
+     "co": "Sleva: Grand Theft Auto V",
+     "druh": "sleva",
+     "site": "Facebook, Instagram, TikTok",
+     "stav": "čeká na ranní ověření slevy"
+    },
+    {
+     "cas": "22:05",
+     "znacka": "Hot Gaming News Daily",
+     "co": "Sleva: Minecraft",
+     "druh": "sleva",
+     "site": "Facebook, Instagram, Threads",
+     "stav": "čeká na ranní ověření slevy"
+    }
+   ]
+  },
+  {
+   "nazev": "Kontrola a vydání",
+   "veta": "Než něco vyjde, ověří se slevy a odkazy; hlídač pak kontroluje, že to opravdu vyšlo.",
+   "stav": "ceka",
+   "stav_text": "Čeká na ranní kontrolu",
+   "posledni": null,
+   "radky": [
+    {
+     "popis": "Ranní kontrola slev",
+     "hodnota": "ještě neproběhla – běží v 6:30",
+     "pozn": "neověřená sleva nevyjde"
+    },
+    {
+     "popis": "Dnes vyšlo",
+     "hodnota": "16 publikací",
+     "pozn": null
+    }
+   ],
+   "rozhodnuti": null
+  },
+  {
+   "nazev": "Co nám to přineslo",
+   "veta": "Skutečné výsledky – kolik lidí přišlo a kolik pokračovalo do obchodu.",
+   "stav": "ok",
+   "stav_text": "V pořádku",
+   "posledni": null,
+   "radky": [
+    {
+     "popis": "Z příspěvků na sítích · 7 dní",
+     "hodnota": "113 návštěv webu · 0 prokliků do obchodu",
+     "pozn": null
+    },
+    {
+     "popis": "Z YouTube · 7 dní",
+     "hodnota": "866 návštěv webu · 7 prokliků do obchodu",
+     "pozn": null
+    },
+    {
+     "popis": "Všechny weby · 7 dní",
+     "hodnota": "1 183 návštěv · 34 prokliků",
+     "pozn": null
+    }
+   ],
+   "rozhodnuti": "Tyhle výsledky se vracejí manažerům a ovlivní další plán."
+  }
+ ],
+ "testy": [
+  {
+   "nazev": "Nejlepší časy příspěvků",
+   "stav": "probíhá",
+   "kdy": "29. 11. – 5. 12.",
+   "co": "Zkoušíme různé časy vydání a měříme, kdy mají příspěvky největší úspěch."
+  },
+  {
+   "nazev": "Hardwarové Shorty",
+   "stav": "probíhá",
+   "kdy": "vyhodnocení kolem 16. 12.",
+   "co": "Tři krátká hardwarová videa denně – sledujeme, jestli přivádějí lidi."
+  }
+ ]
+}
