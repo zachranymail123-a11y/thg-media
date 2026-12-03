@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T23:10+01:00",
+ "at": "2026-12-03T23:12+01:00",
  "souhrn": {
   "stav": "ok",
   "nadpis": "Plán na zítřek připraven",
@@ -166,12 +166,7 @@
       },
       {
        "popis": "Zjištění",
-       "hodnota": "Shorty dlouhé 16–30 s si vedou o 36 % lépe než ostatní (130 videí).",
-       "pozn": null
-      },
-      {
-       "popis": "Zjištění",
-       "hodnota": "Shorty dlouhé nad 60 s si vedou o 39 % hůř než ostatní (22 videí).",
+       "hodnota": "dosavadní vyhodnocení upřednostňuje Shorty dlouhé 16–30 s",
        "pozn": null
       }
      ],
@@ -351,7 +346,7 @@
      "pozn": null
     }
    ],
-   "rozhodnuti": "YouTube přivádí lidi i prokliky do obchodů; sítě zatím lidi přivádějí, ale do obchodu z nich zatím nikdo nepokračoval. Tyhle výsledky se vracejí manažerům a ovlivní další plán."
+   "rozhodnuti": "YouTube přivádí lidi i prokliky do obchodů; sítě přivádějí návštěvníky, ale zatím jsme nezaznamenali žádný jejich proklik do obchodu. Tyhle výsledky se vracejí manažerům a ovlivní další plán."
   }
  ],
  "testy": [
