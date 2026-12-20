@@ -17,11 +17,11 @@
   "maskableIconUrl": "https://raw.githubusercontent.com/zachranymail123-a11y/thg-media/main/android/maskable-512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
-    "path": "./upload.jks",
+    "path": "./upload.keystore",
     "alias": "upload"
   },
-  "appVersionName": "1.0.0",
-  "appVersionCode": 1,
+  "appVersionName": "1.0.1",
+  "appVersionCode": 2,
   "shortcuts": [
     {
       "name": "Hry zdarma",
@@ -33,6 +33,18 @@
       "name": "Slevy týdne",
       "shortName": "Slevy",
       "url": "/slevy-tydne/?utm_source=android&utm_medium=shortcut",
+      "chosenIconUrl": "https://raw.githubusercontent.com/zachranymail123-a11y/thg-media/main/android/icon-192.png"
+    },
+    {
+      "name": "AI hledání levných her a softwaru",
+      "shortName": "AI hledání",
+      "url": "/hledat/?utm_source=android&utm_medium=shortcut",
+      "chosenIconUrl": "https://raw.githubusercontent.com/zachranymail123-a11y/thg-media/main/android/icon-192.png"
+    },
+    {
+      "name": "Hlídání cen her",
+      "shortName": "Hlídání cen",
+      "url": "/upozorneni/?utm_source=android&utm_medium=shortcut",
       "chosenIconUrl": "https://raw.githubusercontent.com/zachranymail123-a11y/thg-media/main/android/icon-192.png"
     }
   ],
@@ -53,5 +65,5 @@
     "gamekeysdeals.com"
   ],
   "retainedBundles": [],
-  "appVersion": "1.0.0"
+  "appVersion": "1.0.1"
 }
