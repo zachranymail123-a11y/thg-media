@@ -20,8 +20,8 @@
     "path": "./upload.keystore",
     "alias": "upload"
   },
-  "appVersionName": "1.0.2",
-  "appVersionCode": 3,
+  "appVersionName": "1.0.3",
+  "appVersionCode": 4,
   "shortcuts": [
     {
       "name": "Hry zdarma",
@@ -59,11 +59,20 @@
   "isMetaQuest": false,
   "fullScopeUrl": "https://nejlevnejsihry.link/",
   "minSdkVersion": 24,
-  "orientation": "default",
+  "orientation": "portrait",
   "fingerprints": [],
   "additionalTrustedOrigins": [
     "gamekeysdeals.com"
   ],
   "retainedBundles": [],
-  "appVersion": "1.0.2"
+  "appVersion": "1.0.3",
+  "shareTarget": {
+    "action": "/hledat/",
+    "method": "GET",
+    "params": {
+      "title": "sdileno_nazev",
+      "text": "sdileno",
+      "url": "sdileno_url"
+    }
+  }
 }
