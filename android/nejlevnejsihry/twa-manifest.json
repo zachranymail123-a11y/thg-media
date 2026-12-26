@@ -20,8 +20,8 @@
     "path": "./upload.keystore",
     "alias": "upload"
   },
-  "appVersionName": "1.0.3",
-  "appVersionCode": 4,
+  "appVersionName": "1.0.4",
+  "appVersionCode": 5,
   "shortcuts": [
     {
       "name": "Hry zdarma",
@@ -65,9 +65,9 @@
     "gamekeysdeals.com"
   ],
   "retainedBundles": [],
-  "appVersion": "1.0.3",
+  "appVersion": "1.0.4",
   "shareTarget": {
-    "action": "/hledat/",
+    "action": "https://nejlevnejsihry.link/hledat/",
     "method": "GET",
     "params": {
       "title": "sdileno_nazev",
