@@ -1,0 +1,1 @@
+GTX 1650: z 896 na 2304 CUDA jader
